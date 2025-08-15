@@ -1,0 +1,219 @@
+/* Ensure sections are centered when navigated to from navbar */
+#about, #skills, #projects, #contact, #queries {
+    scroll-margin-top: 80px;
+}
+.card {
+    border-radius: 1rem;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    border: none;
+    margin-bottom: 2rem;
+}
+.card-header {
+    background: #fff;
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    padding-bottom: 0;
+}
+.card-title, .card-text, .btn, .btn-sm {
+    font-family: 'TikTok Sans', Arial, sans-serif;
+}
+.btn-outline-success.btn-sm {
+    padding: 6px 18px;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+}
+/* Profile image styling */
+.profile-img {
+    box-shadow: 0 4px 24px rgba(25, 118, 210, 0.15);
+    border-radius: 50%;
+    border: 6px solid #fff;
+    margin-bottom: 10px;
+    transition: transform 0.3s;
+}
+.profile-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 32px rgba(25, 118, 210, 0.25);
+}
+body {
+    font-family: 'TikTok Sans', Arial, sans-serif;
+    background: linear-gradient(135deg, #f4f4f9 60%, #e3f2fd 100%);
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+#divheader {
+    background-color: blueviolet;
+    color: black;
+    display: flex;
+    justify-content: center;
+   
+}
+
+#heading {
+    margin: 0;
+    color: white;
+}
+.animated-dog{
+  
+    display: block;
+    margin: 20px auto;
+    float: right;
+}
+#footer {
+    background: #222;
+    color: #fff !important;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 2em;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+a {
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0d47a1;
+}
+
+ul {
+    list-style-type: square;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    max-width: 500px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"], .btn-primary {
+    background-color: #1976d2;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover, .btn-primary:hover {
+    background-color: #0d47a1;
+}
+
+h1, h2, h5 {
+    font-family: 'TikTok Sans', Arial, sans-serif;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5em;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1em;
+    letter-spacing: 0.5px;
+}
+
+.lead {
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 1.5em;
+}
+
+.section-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    padding: 2em 2em 1em 2em;
+    margin-bottom: 2em;
+}
+
+.list-group-item {
+    font-size: 1.08rem;
+    background: transparent;
+    border: none;
+    padding-left: 0;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #444;
+}
+
+.btn-primary {
+    background: #1976d2;
+    border: none;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background: #0d47a1;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #1976d2;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 2em;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.tiktok-sans-unique {
+    font-family: "TikTok Sans", Arial, sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+      "slnt" 0,
+      "wdth" 100;
+}
+
+@media (max-width: 768px) {
+    .section-card {
+        padding: 1em;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+    .container {
+        padding: 0 10px;
+    }
+}
